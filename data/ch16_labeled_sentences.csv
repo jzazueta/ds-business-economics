@@ -1,0 +1,601 @@
+review_id,sentence,aspect
+R52970,"Also, their salsa macha is perfectly balanced with chicken.",flavor_pos
+R52931,will order again.,other
+R52258,"To be fair, my mole negro is rich and smoky.",flavor_pos
+R50389,"To be fair, it was too hot for my kids.",heat
+R51216,"My salsa macha was bland, not what I expected.",flavor_neg
+R51841,Everything was quick.,delivery_pos
+R50388,The sauce tasted like ketchup compared to homemade.,flavor_neg
+R50140,"Their mole poblano is delicious, my family loved it.",flavor_pos
+R52518,"Also, the mole negro is amazing with chicken.",flavor_pos
+R52964,"Honestly, their mole negro has real depth, my family loved it.",flavor_pos
+R52610,The sauce tasted flat!,flavor_neg
+R51706,The order took 10 days.,late
+R52597,"Also, my chipotle salsa tastes just like my grandmother's!",flavor_pos
+R52339,"To be fair, this salsa macha is complex and earthy.",flavor_pos
+R52037,The mole poblano gets expensive once you add shipping.,price
+R53117,Will order again.,other
+R53513,The salsa has a nice slow heat.,heat
+R52763,Great gift for my family.,other
+R52055,Their salsa macha tastes just like my grandmother's on enchiladas.,other
+R50834,This chipotle salsa beats anything at the store with chicken!,flavor_pos
+R50265,The sauce is perfectly balanced with chicken!,flavor_pos
+R51647,The package arrived fast and well packed!,delivery_pos
+R51861,"The mole negro reminds me of Puebla, you can taste the dried chiles.",flavor_pos
+R52181,My mole negro reminds me of Puebla with chicken.,flavor_pos
+R51700,The sauce lacked depth compared to homemade.,flavor_neg
+R51138,"This chipotle salsa is delicious, we finished the jar in one dinner!",flavor_pos
+R53823,"it gets expensive once you add shipping, but it is imported.",price
+R53192,The sauce tastes like home.,delivery_pos
+R53388,Everything arrived as promised.,delivery_pos
+R50896,"This salsa macha is rich and smoky, we finished the jar in one dinner!",flavor_pos
+R52813,"my chipotle salsa tastes just like my grandmother's, we finished the jar in one dinner.",flavor_pos
+R53838,The sauce was too sweet.,flavor_neg
+R52658,Their mole poblano is perfectly balanced!,flavor_pos
+R50977,The mole poblano lacked depth.,flavor_neg
+R51296,"Their mole poblano reminds me of Puebla, you can taste the dried chiles.",flavor_pos
+R53832,"Their mole poblano reminds me of Puebla, we finished the jar in one dinner.",flavor_pos
+R53797,"The morita salsa reminds me of Puebla, you can taste the dried chiles.",delivery_pos
+R51251,"Honestly, the jar is worth the price for the size.",price
+R53814,My pipian verde reminds me of Puebla on enchiladas.,flavor_pos
+R50746,This salsa macha is rich and smoky.,flavor_pos
+R51193,Very disappointed.,other
+R52260,Two jars came with broken glass inside.,breakage
+R52275,"Everything was quick, nicely wrapped.",delivery_pos
+R51540,My new favorite.,other
+R52296,This salsa macha beats anything at the store on enchiladas.,flavor_pos
+R50902,Exepcted better!,other
+R52964,Great gift for my family.,other
+R51501,Their chipotle salsa is rich and smoky.,flavor_pos
+R50365,"Their morita salsa is the real thing, you can taste the dried chiles.",flavor_pos
+R52464,My order showed up after the promised date.,late
+R51659,"it is a fair price for the quality, but it is imported.",price
+R53522,Probably will not order again.,other
+R50340,My new favorite.,other
+R52749,The chipotle salsa is the real thing on enchiladas.,flavor_pos
+R50874,Highly recommend.,other
+R52491,This mole poblano lakced depth compared to homemade.,flavor_neg
+R53220,My mole poblano is amazing on enchiladas!,flavor_pos
+R52034,the salsa macha has real depth with chicken.,flavor_pos
+R51613,Their mole negro is rich and smoky.,flavor_pos
+R53573,"One of the jars broke in transit, what a mess!",breakage
+R50196,The morita salsa gets expensive once you add shipping for the size.,price
+R51911,"Overall, the glass jar arrived wet and sticky and ruined the other jars.",breakage
+R53210,"Honestly, my order was delayed and I missed the dinner I planned!",late
+R51216,The package came on time.,delivery_pos
+R52176,My mole poblano is amazing with chicken.,flavor_pos
+R53781,"Honestly, my order arrived fast, the jars were well protected.",delivery_pos
+R52368,"my order arrived 5 days late, i had to buy something else.",late
+R53800,"This pipian verde reminds me of Puebla, we finished the jar in one dinner.",flavor_pos
+R51770,"The mole poblano reminds me of Puebla, you can taste the dried chiles.",flavor_pos
+R53728,"Also, already told my friends.",other
+R53008,The mole negro is complex and earthy.,flavor_pos
+R53822,"This salsa macha tastes just like my grandmother's, we finished the jar in one dinner.",flavor_pos
+R50633,This pipian verde has real depth.,flavor_pos
+R52129,"The package arrived fast, the jars were well protected.",delivery_pos
+R50253,Will order again!,other
+R51307,The salsa could use more heat.,heat
+R50430,"Btw, the jar gets expensive once you add shipping.",price
+R53212,This chipotle salsa beats anything at the store with chicken.,flavor_pos
+R50035,The mole poblano is perfectly balanced.,flavor_pos
+R52806,"Btw, the jar is not cheap but worth it.",price
+R52305,The sauce is delicious.,flavor_pos
+R50736,"My order sat in a warehouse for days, I had to buy something else.",late
+R52574,"This chipotle salsa is amazing, my family loved it.",flavor_pos
+R53530,The mole poblano is amazing.,flavor_pos
+R50387,This salsa macha is delicious!,flavor_pos
+R51232,"Also, their mole poblano is delicious, my family loved it.",flavor_pos
+R52606,Great gift for my family.,other
+R52002,This mole poblano was too sweet compared to homemade.,flavor_neg
+R52074,"Overall, the sauce is delicious, you can taste the dried chiles.",flavor_pos
+R52511,five stars!,other
+R53342,This mole poblano is delicious with chicken.,flavor_pos
+R50556,The salsa has a nice slow heat for my taste.,heat
+R51877,"Overall, two jars was broken.",breakage
+R51250,Their mole negro is perfectly balanced.,flavor_pos
+R52085,"Btw, the jar is not cheap but worth it.",price
+R52665,My new favorite.,other
+R53358,Expected better.,other
+R50461,my pipian verde is rich and smoky.,flavor_pos
+R52938,Their salsa macha is delicious.,flavor_pos
+R51515,The sauce tastes like home.,flavor_pos
+R52629,This one is hotter than it looks the first time!,heat
+R50804,The package came on time and well packed.,delivery_pos
+R52630,"The mole poblano is amazing, you can taste the dried chiles.",flavor_pos
+R51694,The pipian verde costs more than I would like.,price
+R50039,The mole poblano had a bittre aftertaste.,flavor_neg
+R51704,Already told my friends!,other
+R53767,"Their mole poblano reminds me of Puebla, we finished the jar in one dinner!",flavor_pos
+R51614,The sauce tasted flat.,flavor_neg
+R52943,The pipian verde jar came shattered.,breakage
+R53224,The mole negro tastes just like my grandmother's on enchiladas.,flavor_pos
+R50263,"The jar costs more than I would like, but it is imported.",delivery_pos
+R52641,"The order showed up in 6 days, the jars were well protected.",delivery_pos
+R52690,five stars.,other
+R50404,"The mole poblano lacked depth, not what I expected.",flavor_neg
+R50002,"Overall, the order sat in a warehouse for days.",late
+R50537,A jar arrived cracked and the box was soaked!,breakage
+R53056,"The mole poblano is the real thing, you can taste the dried chiles!",flavor_pos
+R53730,The pipian verde is rich and smoky.,flavor_pos
+R51223,The pipian verde is not as spicy as I expected.,heat
+R50915,The order showed up in 5 days.,delivery_pos
+R52489,"The sauce beats anything at the store, you can taste the dried chiles!",flavor_pos
+R51563,Their pipian verde tastes just like my grandmother's.,flavor_pos
+R50722,Highly recommend!,other
+R50462,My order showed up in 3 days.,delivery_pos
+R50004,"Overall, the sauce tasted flat compared to homemade.",flavor_neg
+R53347,"The mole poblano lacked depth, not what I expected!",flavor_neg
+R52650,the jar is a fair price for the quality.,price
+R53095,"overall, this salsa macha is perfectly balanced.",flavor_pos
+R51728,"This salsa macha was disappointing, I will stick to my usual brand.",flavor_neg
+R50467,The sauce reminds me of Puebla!,flavor_pos
+R53207,"Btw, the chipotle salsa was bland.",flavor_neg
+R50277,The chipotle salsa is not as spicy as I expected for my taste.,heat
+R51227,The mole poblano beats anything at the store.,flavor_pos
+R53792,"To be fair, the mole poblano is perfectly balanced on enchiladas!",flavor_pos
+R50362,The pipian verde is mild.,heat
+R50160,Highly recommend.,other
+R52511,This one has a nice slow heat.,heat
+R51822,A jar was in pieces and the box was soaked.,breakage
+R51327,"This salsa macha tastes like home, my family loved it.",flavor_pos
+R52476,This salsa macha is rich and smoky.,flavor_pos
+R53066,"This pipian verde tastes like home, you can taste the dried chiles!",flavor_pos
+R50315,The mole poblano is a fair price for the quality.,price
+R52945,The sauce lacked depth.,flavor_neg
+R52948,The package was quick and well packed.,delivery_pos
+R52747,The order arrived 3 days late and I missed the dinner I planned.,late
+R50036,This mole poblano is rich and smoky.,flavor_pos
+R51873,"This salsa macha tastes just like my grandmother's, you can taste the dried chiles!",flavor_pos
+R50009,The jar is pricey for a small jar for the size.,price
+R51213,"It is not cheap but worth it, but it is imported.",price
+R53327,"This chipotle salsa is perfectly balanced, my family loved it.",flavor_pos
+R53437,The box was delayed.,late
+R53069,One jar came shattered because there was no padding.,breakage
+R52718,"This mole poblano reminds me of Puebla, we finished the jar in one dinner.",flavor_pos
+R50916,"To be fair, expected better.",other
+R50172,"Btw, my mole negro is the real thing.",flavor_neg
+R52573,"The sauce tastes just like my grandmother's, you can taste the dried chiles!",flavor_pos
+R52844,My pipian verde was bland.,flavor_neg
+R52779,The sauce tasted like ketchup compared to homemade.,flavor_neg
+R51347,Five stars.,breakage
+R50387,Highly recommend.,flavor_neg
+R52186,"This mole negro is perfectly balanced, we finished the jar in one dinner.",flavor_pos
+R52321,The mole poblano is not cheap but worth it.,price
+R53055,My new favorite.,other
+R50056,"To be fair, the jar gets expensive once you add shipping, but it is imported.",price
+R50975,My salsa mahca reminds me of Puebla.,flavor_pos
+R51329,Their salsa macha is rich and smoky!,flavor_pos
+R50293,Highyl recommend.,other
+R51952,Already told my friends.,other
+R51508,"To be fair, my pipian vrede was oddly sour.",flavor_neg
+R50943,The glass jar came shattered and ruined the other jars!,breakage
+R53183,This one is hotter than it looks the first time.,heat
+R51836,"My morita salsa had a bitter aftertaste, not what I expected.",flavor_neg
+R50091,A jar was in pieces.,breakage
+R53312,Will order again.,other
+R52338,"My salsa macha is complex and earthy, my family loved it.",flavor_pos
+R51806,"Overall, it has a nice slow heat.",heat
+R52586,"To be fair, highly recommend!",other
+R52411,"A jar arrived wet and sticky, sauce everywhere.",breakage
+R53087,the sauce had a bitter aftertaste!,flavor_neg
+R52363,"Overall, my chipotle salsa is perfectly balanced, we finished the jar in one dinner!",flavor_pos
+R52253,"This mole negro had a bitter aftertaste, I will stick to my usual brand.",flavor_neg
+R51840,"The order sat in a warehouse for days, tracking never updated.",late
+R53273,The chipotle salsa is worth the price.,price
+R50530,Already told my friends.,other
+R51271,Their pipian verde is perfectly balanced.,flavor_pos
+R50541,My chipotle salsa tastes just like my grandmother's!,flavor_pos
+R52345,"Honestly, my pipian verde is delicious, you can taste the dried chiles.",flavor_pos
+R50986,very disappointed.,other
+R52291,The package arrived fast and well packed.,delivery_pos
+R53248,My new favorite.,other
+R53389,The sauce has real depth.,flavor_pos
+R50962,"Also, the sauce reminds me of Puebla.",flavor_pos
+R52162,One of the jars came with broken glass inside and the box was soaked.,breakage
+R53640,Probably will not order again.,other
+R52015,"Also, the pcakage showed up in 4 days, nicely wrapped.",delivery_pos
+R51780,"The morita salsa beats anything at the store, you can taste the dried chiles.",flavor_pos
+R52910,"My salsa macha is amazing, you can taste the dried chiles.",flavor_pos
+R51713,My salsa macha is amazing.,flavor_pos
+R52679,Two jars was broken!,breakage
+R52263,This mole negro tastes just like my grandmother's on enchiladas.,flavor_pos
+R52223,The package got stuck in transit and I missed the dinner I planned.,late
+R53428,This one has a nice slow heat for my taste.,heat
+R51909,the morita salsa is a bit pricey for the size.,price
+R51002,Expected better.,other
+R52154,five stars.,other
+R52322,"The order showed up in 3 days, every jar intact.",delivery_pos
+R51798,"The mole poblano tastes like home, we finished the jar in one dinner.",flavor_pos
+R50950,"Overall, my mole poblano is the real thing.",flavor_pos
+R50877,The package arrived fast.,delivery_pos
+R51111,Five stars.,other
+R52325,"Btw, everything arrived fast, the jars were well protected.",delivery_pos
+R53474,"Overall, my salsa macha tastes just like my grandmother's, my family loved it!",flavor_pos
+R53743,My chipotle salsa is delicious on enchiladas.,flavor_pos
+R53096,My mole negro is the real thing.,flavor_pos
+R53257,"This salsa macha beats anything at the store, my family loved it!",flavor_pos
+R51731,"Honestly, it is worth the price, but it is imported.",price
+R52151,"honestly, my new favorite.",other
+R50564,"Honestly, their mole poblano is perfectly balanced with chicken.",flavor_pos
+R53127,"It is not cheap but worth it, but it is imported.",price
+R52403,"to be fair, will order again.",other
+R51253,"The sauce beats anything at the store, my family loved it.",flavor_pos
+R52614,"Also, five stars.",other
+R50769,the mole poblano has a nice slow heat for my taste.,heat
+R52165,"Overall, expected better.",other
+R50349,The morita salsa is a fair price for the quality.,price
+R52436,My new favorite.,other
+R51328,"My order arrived a week late, I had to buy something else.",late
+R51339,The sauce tastes like home.,flavor_pos
+R52733,"To be fair, this mole poblano tastes just like my grandmother's with chicken!",flavor_pos
+R50818,"My mole negro tastes just like my grandmother's, you can taste the dried chiles.",flavor_pos
+R50430,"Overall, their morita salsa has real depth, my family loved it.",flavor_pos
+R50046,"My salsa macha reminds me of Puebla, we finished the jar in one dinner.",delivery_pos
+R51356,The sauce reminds me of Puebla on enchiladas.,flavor_neg
+R50906,"To be fair, this chipotle salsa is amazing.",flavor_pos
+R52705,The salsa macha is worth the price.,price
+R50686,Very disappointed.,other
+R51070,"Overall, the salsa could use more heat.",heat
+R52771,"Their mole poblano is rich and smoky, my family loved it.",flavor_pos
+R51813,My new favorite!,other
+R52233,this one could use more heat.,heat
+R51119,This chipotle salsa is amazing with chicken!,flavor_pos
+R51121,This one has a nice slow heat.,heat
+R50169,The package took 9 days.,late
+R51445,The jar costs more than I would like.,price
+R53016,"Honestly, the package arrived early, the jars were well protected.",delivery_pos
+R51974,"Overall, the jar gets expensive once you add shipping.",price
+R51689,The mole poblano is amazing on enchiladas.,flavor_pos
+R53000,Will order again.,other
+R53729,Their mole negro is delicious on enchiladas!,flavor_pos
+R51229,"Btw, my pipian verde tasted flat, I will stick to my usual brand.",flavor_neg
+R52016,"Everything arrived early, every jar intact!",delivery_pos
+R52928,Not happy with this order!,other
+R52307,My chipotle salsa tasted like ketchup!,flavor_neg
+R53518,"Also, not happy with this order!",other
+R50757,"Everything arrived fast, the jars were well protected.",delivery_pos
+R50637,"Their mole poblano is amazing, we finished the jar in one dinner.",flavor_pos
+R51794,"The sauce is rich and smoky, you can taste the dried chiles.",flavor_pos
+R53166,The sauce has real depth.,flavor_pos
+R51623,My new favorite.,other
+R53205,"Their chipotle salsa has real depth, we finished the jar in one dinner.",flavor_pos
+R50147,My order showed up after the promised date and I missed the dinner I planned.,late
+R50451,The order arrived fast and well packed.,delivery_pos
+R52750,"the sauce beats anything at the store, we finished the jar in one dinner.",flavor_pos
+R52418,The salsa has a nice slow heat.,heat
+R50393,My morita salsa has real depth on enchiladas.,flavor_pos
+R50297,The pipian verde has real depth with chicken.,flavor_pos
+R53072,The salsa macha is a fair price for the quality.,price
+R52842,"Btw, this morita salsa is delicious, you can taste the dried chiles.",flavor_pos
+R53602,"The sauce beats anything at the store, my family loved it.",flavor_pos
+R52278,"The salsa macha is worth the price, but it is imported.",price
+R50967,"Overall, the sauce beats anything at the store, my family loved it.",flavor_pos
+R53287,The sauce tasted like paste compared to homemade.,flavor_neg
+R52943,"Also, their pipian verde has real depth!",late
+R51342,"Honestly, great gift for my family!",other
+R51453,"The glass jar was in pieces, sauce everywhere.",breakage
+R51085,"Also, the salsa is hotter than it looks for my taste!",heat
+R51014,"The box was very slow, tracking never updated.",late
+R50137,"Honestly, my mole negro is complex and earthy.",flavor_pos
+R51153,The morita salsa tastes like home with chicken.,flavor_pos
+R52372,My new favorite.,other
+R51001,"The roder arrived a week late, no explanation.",late
+R51491,The pipian verde was too hot for my kids the first time.,heat
+R51281,Their mole negro has real depth.,flavor_pos
+R52158,Their mole poblano reminds me of Puebla!,flavor_pos
+R52178,The sauce is rich and smoky.,flavor_pos
+R52431,"The jar is worth the price, but it is imported.",price
+R51358,This one is not as spicy as I expected!,heat
+R50850,"Also, the morita salsa has real depth.",flavor_pos
+R51213,This chipotle salsa was oddly sour.,flavor_neg
+R51011,The jar is worth the price for the size.,price
+R52270,"the order was quick, the jars were well protected.",delivery_pos
+R51758,Already told my friends.,other
+R53425,It was too hot for my kids.,heat
+R51430,Highly recommend!,other
+R50446,The morita salsa was disappointing.,flavor_neg
+R53398,My order showed up in 3 days.,delivery_pos
+R50519,Will order again.,other
+R50450,"Honestly, this morita salsa tastes just like my grandmother's, my family loved it.",flavor_pos
+R52349,This chipotle salsa is rich and smoky!,flavor_pos
+R53646,My mole poblano tastes like home.,flavor_pos
+R51017,expected better.,other
+R50375,"To be fair, the box was delayed, tracking never updated.",late
+R50170,"The mole poblano costs more than I would like, but it is imported.",price
+R51263,"Btw, the mole poblano jar had a cracked lid and the box was soaked.",breakage
+R51725,"One of the jars came shattered, sauce everywhere.",breakage
+R50665,"Everything arrived as promised, every jar intact.",delivery_pos
+R51390,Will order again.,other
+R53728,The salsa is pretty spicy so go easy.,heat
+R50103,"Btw, this morita salsa is delicious, my family loved it.",flavor_pos
+R51205,"This morita salsa is amazing, we finished the jar in one dinner!",flavor_pos
+R52713,The mole poblano beats anything at the store with chicken.,flavor_pos
+R50922,"My order arrived fast, every jar intact.",delivery_pos
+R50167,"Btw, great gift for my family.",other
+R52809,"Btw, the box was very slow, tracking nevre updated.",late
+R52524,A jar arrived cracked because there was no padding.,breakage
+R51191,"overall, highly recommend.",other
+R53005,"Honestly, great gift for my family.",other
+R53693,My new favorite!,other
+R52746,The jar is pricey for a small jar.,price
+R52863,my order arrived a week late.,late
+R53290,"Overall, expected better.",other
+R50590,this one could use more heat for my taste.,heat
+R50386,It gets expensive once you add shipping.,price
+R52940,Five stars.,other
+R50540,Highly recommend.,other
+R53083,The pipian verde is complex and earthy on enchiladas.,late
+R52071,"The jar is not cheap but worth it, but it is imported.",price
+R52549,It has the right spice level for my taste.,heat
+R51036,It has a nice slow heat for my taste.,heat
+R52427,The jar is worth the price.,price
+R50637,"Overall, great gift for my family.",other
+R52829,My new favorite.,other
+R51837,Probably will not order again.,other
+R51752,"The order arrived fast, nicely wrapped.",delivery_pos
+R50618,The salsa macha gets expensive once you add shipping for the size!,price
+R53105,"Their mole poblano beats anything at the store, we finished the jar in one dinner.",flavor_pos
+R51469,"One of the jars leaked all over the box, what a mess.",breakage
+R53534,Very disappointed!,other
+R51200,"Overall, expected better.",other
+R50907,"Btw, the sauce is amazing, my family loved it!",flavor_pos
+R52175,It is hotter than it looks.,heat
+R52640,"honestly, five stars.",other
+R51022,"This chipotle aslsa tastes just like my grandmother's, we finished the jar in one dinner.",flavor_pos
+R50940,"To be fair, will order again.",other
+R52185,"It gets expensive once you add shipping, but it is imported!",price
+R53165,"Also, the mole negro tastes just like my grandmother's.",flavor_pos
+R52032,"Also, great gift for my family.",other
+R50750,Already told my friends.,other
+R50398,The sauce is perfectly balanced.,flavor_pos
+R52520,Already told my friends.,other
+R50272,The jar is pricey for a small jar.,price
+R50602,The sauce tasted like ketchup compared to homemade.,flavor_neg
+R52572,The package arrived fast and well packed.,delivery_pos
+R50582,"My chipotle salsa is rich and smoky, we finished the jar in one dinner.",flavor_pos
+R50154,"My mole poblano has real depth, my family loved it.",flavor_neg
+R50508,"Btw, my salsa macha is delicious.",delivery_pos
+R51931,one of the jars was broken.,breakage
+R52489,Will order again.,other
+R52338,My new favorite.,other
+R52446,"The mole poblano is perfectly balanced, you can taste the dried chiles.",flavor_pos
+R53027,The sauce tasted like ketchup.,flavor_neg
+R52044,"Btw, the mole poblano tastes like home!",flavor_pos
+R51826,"This mole negro is delicious, my family loved it.",flavor_pos
+R50259,The mole poblano is a bit pricey for the size!,price
+R50689,The sauce has real depth.,flavor_pos
+R53188,Will order again.,other
+R50458,The chipotle salsa is delicious with chicken.,flavor_pos
+R52415,"The sauce tastes just like my grandmother's, you can taste the dried chiles.",flavor_pos
+R52825,iHghly recommend.,other
+R51383,"It is a fair price for the quality, but it is imported.",price
+R53151,It is pricey for a small jar for the size.,price
+R51126,"Their mole negro is the real thing, we finished the jar in one dinner.",flavor_pos
+R52958,Great gift for my family.,other
+R53620,Expected better.,other
+R50287,My chipotle salsa beats anything at the store on enchiladas.,flavor_pos
+R50782,My order showed up in 4 days.,delivery_pos
+R51379,"To be fair, my new favorite.",other
+R51377,It could use more heat.,heat
+R50159,The pipian verde tastes just like my grandmother's on enchiladas.,flavor_pos
+R51181,"Honestly, the package showed up in 4 days, the jars were well protected.",delivery_pos
+R52538,"The package came on time, nicely wrapped.",heat
+R50440,"Their mole poblano is rich and smoky, we finished the jar in one dinner.",flavor_pos
+R52245,"Honestly, the package showed up in 5 days, every jar intact.",delivery_pos
+R50920,"Honestly, great gift for my family.",other
+R50821,the chipotle salsa is amazing with chicken.,flavor_pos
+R53236,Their salsa macha beats anything at the store.,flavor_pos
+R53391,This one has a nice slow heat.,heat
+R52932,A jar had a cracked lid because there was no padding.,breakage
+R50094,Probably will not order again.,other
+R51895,"Honestly, the package was quick and well packed.",delivery_pos
+R50071,"Their salsa macha tastes just like my grandmother's, my family loved it.",flavor_pos
+R51334,it costs more than i would like.,price
+R53426,The mole poblano reminds me of Puebla!,flavor_pos
+R52376,The package was quick.,delivery_pos
+R51051,This morita salsa is delicious with chicken.,flavor_pos
+R53800,"Also, the package was quick, nicely wrapped.",delivery_pos
+R50207,The salsa has the right spice level for my taste.,heat
+R50674,The sauce was oddly sour.,flavor_neg
+R53221,"My morita salsa is delicious, we finished the jar in one dinner.",flavor_pos
+R52141,The salsa macha was bland.,flavor_neg
+R50956,"it costs more than i would like, but it is imported.",price
+R53569,The chipotle salsa gets expensive once you add shipping.,price
+R51944,My new favorite.,delivery_pos
+R53380,"also, the sauce reminds me of puebla!",flavor_pos
+R51012,"Also, my salsa macha is amazing, you can taste the dried chiles.",flavor_pos
+R52522,"to be fair, the mole poblano is delicious, we finished the jar in one dinner.",flavor_pos
+R51102,"Btw, the morita sasla is mild.",heat
+R52767,My order showed up in 6 days.,delivery_pos
+R51173,"My pipian verde was bland, not what I expected!",flavor_neg
+R52486,The chipotle salsa jar arrived cracked.,breakage
+R50963,"My salsa macha is the real thing, my family loved it!",flavor_pos
+R52989,The sauce was disappointing compared to homemade.,flavor_neg
+R52312,"This chipotle salsa tastes just like my grandmother's, we finished the jar in one dinner.",flavor_pos
+R52871,Great gift for my family!,other
+R51858,The salsa is mild.,heat
+R53379,"The pipian verde is amazing, my family loved it.",flavor_pos
+R52362,"Btw, the package came on time, the jars were well protected.",delivery_pos
+R53298,The sauce tasted flat.,flavor_neg
+R53768,Very disappointed.,other
+R52533,The salsa was too hot for my kids!,heat
+R52552,Already told my friends.,other
+R51099,"To be fair, the order came on time, every jar intact.",delivery_pos
+R52642,My mole negro had a bitter aftertaste!,flavor_neg
+R50228,"The salsa macha is perfectly balanced, we finished the jar in one dinner.",flavor_pos
+R51320,"My order arrived early, nicely wrapped.",delivery_pos
+R52023,Will order again.,other
+R53499,Their mole negro is the real thing on enchiladas.,flavor_pos
+R50320,"to be fair, my order was quick and well packed.",delivery_pos
+R51831,It is hotter than it looks!,heat
+R50895,"The order was quick, every jar intact.",delivery_pos
+R51687,"My pipina verde has real depth, we finished the jar in one dinner.",flavor_pos
+R52139,It costs more than I would like.,price
+R50094,"Honestly, this mole poblano reminds me of Puebla, my family loved it!",flavor_pos
+R52607,"Overall, the order arrived early, every jar intact.",delivery_pos
+R50867,"This mole poblano tastes like home, we finished the jar in one dinner.",flavor_pos
+R51019,"The jar is not cheap but worth it, but it is imported.",other
+R53489,"This salsa macha is the real thing, we finished the jar in one dinner.",flavor_pos
+R52601,The morita salsa is rich and smoky on enchiladas.,flavor_neg
+R53581,"Their pipian verde is rich and smoky, we finished the jar in one dinner.",price
+R53194,Two jars was broken and ruined the other jars.,breakage
+R50191,This one is mild for my taste!,heat
+R50777,"it gets expensive once you add shipping, but it is imported.",price
+R50829,This one is hotter than it looks.,heat
+R53249,"To be fair, the pipian verde tastes just like my grandmother's, my family loved it.",flavor_pos
+R52986,"Btw, the package showed up in 3 days and well packed.",delivery_pos
+R50781,"The order came on time, nicely wrapped.",delivery_pos
+R53071,Very disappointed.,other
+R53778,The pakcage arrived 7 days late!,late
+R50066,My mole poblano tasted flat compared to homemade.,flavor_neg
+R50565,The salsa macha is pretty spicy so go easy for my taste.,heat
+R52291,Will order again.,other
+R53098,This one is hotter than it looks for my taste.,heat
+R50961,My order arrived fast and well packed!,delivery_pos
+R51649,the mole negro tasted like ketchup.,flavor_neg
+R53616,"Also, everythnig came on time and well packed!",delivery_pos
+R50989,"To be fair, this one has the right spice level.",heat
+R51013,"the pipian verde is delicious, you can taste the dried chiles.",flavor_pos
+R51849,Already told my friends.,other
+R52333,"Their mole poblano is delicious, my family loved it!",flavor_pos
+R53153,"Also, the pipian verde has a nice slow heat for my taste.",heat
+R53749,"Honestly, the sauce is delicious!",flavor_pos
+R53388,My mole poblano is complex and earthy with chicken.,flavor_pos
+R52766,The box arrived a week late.,late
+R50223,Two jars came shattered!,breakage
+R50319,"To be fair, the salsa macha is pricey for a small jar, but it is imported.",price
+R52859,Their mole negro is amazing on enchiladas.,flavor_pos
+R53142,Expected better.,late
+R52845,the sauce tastes like home.,flavor_pos
+R53559,"My chipotle salsa reminds me of Puebla, you can taste the dried chiles.",flavor_pos
+R52181,The salsa could use more heat.,heat
+R51215,"This mole poblano was oddly sour, not what I expected.",flavor_neg
+R53394,My mole poblano was disappointing.,flavor_neg
+R52198,It is a bit pricey.,price
+R50734,"This mole poblano is delicious, we finished the jar in one dinner!",flavor_pos
+R51794,"The order was quick, every jar intact.",delivery_pos
+R53181,This one is not as spicy as I expected the first time.,heat
+R51723,The package got stuck in transit!,late
+R50573,"The order showed up after the promised date, I had to buy something else.",late
+R51792,The sauce had a bitter aftertaste compared to homemade.,flavor_neg
+R51263,My mole poblano had a bitter aftertaste.,flavor_neg
+R53000,"Also, this morita salsa tastes just like my grandmother's!",flavor_pos
+R53038,This mole negro was oddly sour compared to homemade.,flavor_neg
+R51718,"The sauce is perfectly balanced, we finished the jar in one dinner.",flavor_pos
+R53592,The salsa is mild.,heat
+R52180,"This morita salsa was bland, I will stick to my usual brand.",flavor_neg
+R51568,"This morita salsa had a bitter aftertaste, not what I expected.",flavor_neg
+R52313,the jar is worth the price.,price
+R52724,"My chipotle salsa is delicious, my family loved it.",flavor_pos
+R50484,Great gift for my family.,other
+R53562,"Also, great gift for my family.",other
+R52919,"Their mole poblano is the real thing, we finished the jar in one dinner.",flavor_pos
+R50687,Very disappointed.,other
+R50011,"The sauce beats anything at the store, you can taste the dried chiles.",flavor_pos
+R50447,Not happy with this order!,other
+R52628,The glass jar came shattered and the box was soaked.,breakage
+R53485,It is not as spicy as I expected for my taste.,delivery_pos
+R50060,My mole poblano is amazing on enchiladas!,flavor_pos
+R52337,The sauce was too sweet compared to homemade.,flavor_neg
+R52996,"The sauce is delicious, you can taste the dried chiles!",flavor_pos
+R53714,"Honestly, this salsa macha had a bitter aftertaste!",flavor_neg
+R50832,The sauce is complex and earthy on enchiladas.,flavor_pos
+R53696,the mole negro beats anything at the store.,flavor_pos
+R50824,Great gift for my family.,other
+R50109,"The mole poblano is worth the price, but it is imported.",price
+R51999,The sauce is perfectly balanced with chicken.,flavor_pos
+R52567,It is not as spicy as I expected the first time.,heat
+R51540,"Btw, the order showed up after the promised date, no explanation.",late
+R51138,"The jar is worth the price, but it is imported.",price
+R51915,"Also, my order showde up in 4 days and well packed.",delivery_pos
+R53472,The salsa is pretty spicy so go easy for my taste.,heat
+R52885,This one is mild the first time.,heat
+R50672,The morita salsa is the real thing on enchiladas.,flavor_pos
+R50545,"Everything showde up in 4 days, nicely wrapped.",delivery_pos
+R52823,"Btw, five stars.",other
+R50312,Their morita salsa is the real thing.,flavor_pos
+R51066,The pipian verde is delicious.,flavor_pos
+R52693,"To be fair, their chipotle salsa beats anything at the store.",flavor_pos
+R52784,"This morita sasla beats anything at the store, my family loved it.",flavor_pos
+R53215,Expected better!,other
+R53271,It could use more heat the first time.,heat
+R50615,"Overall, the sauce tastes like home, my family loved it.",flavor_pos
+R51007,The order arrived as promised and well packed.,delivery_pos
+R52154,"Honestly, the jar is not cheap but worth it.",price
+R51034,"One jar came shattered, sacue everywhere.",breakage
+R52759,The sauce has real depth.,flavor_pos
+R50995,Probably will not order again.,other
+R52110,The sauce was disappointing.,flavor_neg
+R50043,"This chipotle salsa tastes just like my grandmother's, you can taste the dried chiles.",flavor_pos
+R52319,The salsa is not as spicy as I expected.,heat
+R50734,Everything was quick.,delivery_pos
+R52247,Two jars was in pieces because there was no padding.,breakage
+R52823,My mole poblano is rich and smoky on enchiladas.,flavor_pos
+R52302,The chipotle salsa gets expensive once you add shipping for the size.,price
+R50586,Will order again.,other
+R52972,The mole poblano is perfectly balanced.,flavor_pos
+R52339,"Also, not happy with this order.",other
+R52771,The package sat in a warehouse for days and I missed the dinner I planned!,late
+R52070,my order got stuck in transit.,late
+R51187,The morita salsa is complex and earthy.,flavor_pos
+R51814,Highly recommend!,other
+R51096,"Honestly, my mole poblano was oddly sour, not what I expected.",other
+R53831,"To be fair, the chipotle salsa is hotter than it looks the first time!",heat
+R52152,"Overall, this salsa macha tasted like ketchup compared to homemade!",flavor_neg
+R52452,Their chipotle salsa reminds me of Puebla with chicken.,flavor_pos
+R52202,The jar costs more than I would like!,price
+R50185,The mole negro is mild for my taste!,heat
+R51312,"Everything arrived early, the jars were well protected.",delivery_pos
+R50458,"One of the jars arrived cracked, what a mess.",breakage
+R53774,This morita salsa was too sweet.,flavor_neg
+R50846,The mole poblano tasted flat!,flavor_neg
+R50548,Five stars.,other
+R50471,"The package came on time, every jar intact.",delivery_pos
+R53691,This mole poblano tasted flat.,flavor_neg
+R52224,The order arrived fast.,delivery_pos
+R50411,"The mole poblano is amazing, my family loved it.",flavor_pos
+R53352,Very disappointed.,other
+R53715,The sauce tastes like home on enchiladas.,flavor_pos
+R53687,The salsa could use more heat the first time!,heat
+R50291,"Overall, the mole negro is a fair price for the quality, but it is imported.",price
+R52464,The pipian verde is perfectly balanced on enchiladas.,flavor_pos
+R52238,"Everything showed up in 4 days, every jar intact.",delivery_pos
+R51235,"The mole poblano reminds me of Puebla, you can taste the dried chiles!",flavor_pos
+R51293,The salsa macha has real depth on enchiladas!,flavor_pos
+R52636,The salsa macha is complex and earthy with chicken.,flavor_pos
+R52986,"Overall, the mole poblano beats anything at the store, we finished the jar in one dinner.",flavor_pos
+R53292,The mole poblano has real depth.,flavor_pos
+R51406,The sauce beats anything at the store with chicken.,flavor_pos
+R51862,"Their mole poblano is the real thing, you can taste the dried chiles.",flavor_pos
+R52157,The order was delayed and I missed the dinner I planned.,late
+R53334,"It is a bit pricey, but it is imported.",price
+R50625,Probably will not order again!,other
+R50788,The salsa has a nice slow heat for my taste!,heat
+R50010,"Their mole poblano is amazing, my family loved it.",flavor_pos
+R52117,"The sauce reminds me of Puebla, you can taste the dried chiles.",breakage
+R52734,The salsa macha is the real thing.,flavor_pos
+R53742,This one is mild the first time.,heat
+R51897,"It is worth the price, but it is imported.",price
+R50548,The morita salsa gets expensive once you add shipping.,price
+R51458,The sauce is complex and earthy with chicken.,flavor_pos
+R53054,The mole poblano is pretty spicy so go easy.,heat
+R52984,"The mole negro is delicious, you can taste the dried chiles.",flavor_pos
+R51328,Already told my friends.,other
+R53232,"Overall, my morita salsa has real depth!",flavor_pos
+R52276,The salsa macha could use more heat.,heat
+R51923,"My mole negro tastes like home, my family loved it.",flavor_pos
+R53780,"Honestly, this morita salsa is rich and smoky with chicken.",flavor_pos
+R50827,Great gift for my family.,other
+R51932,"The mole poblano beats anything at the store, my family loved it.",flavor_pos
+R51825,Five stars.,other
+R53057,My chipotle salsa reminds me of Puebla on enchiladas.,flavor_pos
+R52048,My order showed up in 2 days and well packed!,delivery_pos
+R52355,The sauce beats anything at the store with chicken.,flavor_pos
+R51067,Two jars was in pieces.,breakage
+R52365,Their morita salsa tastes just like my grandmother's on enchiladas.,flavor_pos
+R53366,The morita salsa tasted like paste compared to homemade.,flavor_neg
+R53517,The salsa is pretty spicy so go easy.,heat
+R51245,"Overall, this one is hotter than it looks.",heat
+R53265,It is hotter than it looks the first time!,heat
+R52616,"My order arrived 7 days late, I had to buy something else!",late
+R51603,Probably will not order again.,other
