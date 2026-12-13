@@ -1,0 +1,7 @@
+input,unit,qty_per_kg,linked_series,currency
+corn,kg,1.1,corn_usd_t,USD
+oil,kg,0.25,soyoil_usd_t,USD
+gas,MMBtu,0.0035,gas_usd_mmbtu,USD
+film,kg,0.04,resin_ppi,USD
+freight,kg,1.0,diesel_usd_gal,MXN
+labor_ovh,kg,1.0,,MXN

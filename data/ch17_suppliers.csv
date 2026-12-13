@@ -1,0 +1,10 @@
+supplier_id,supplier_name,input,size,cross_border,gas_intensive,single_source,deliveries_per_month
+S01,Granos del Bravo,corn,large,1,0,0,8
+S02,Comercializadora Delicias,corn,small,0,0,0,8
+S03,Harinas del Norte,corn,large,0,1,0,4
+S04,Aceites Monterrey,oil,large,0,1,0,6
+S05,Refinadora Paso del Norte,oil,small,1,1,0,6
+S06,Empaques Flexibles de Juarez,film,small,1,1,1,4
+S07,PoliFilm del Norte,film,large,0,1,1,4
+S08,Cartones Chihuahua,cartons,small,0,1,1,4
+S09,Sazonadores del Norte,seasoning,small,0,0,1,4
