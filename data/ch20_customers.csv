@@ -1,0 +1,21 @@
+customer_id,customer_name,channel,region
+C01,Supermercados Cumbre,supermarket,Queretaro
+C02,Hiper Comercial del Centro,supermarket,Guanajuato
+C03,Mercados La Huerta,supermarket,San Luis Potosi
+C04,Tiendas Punto Rapido,convenience,Queretaro
+C05,Minisuper El Faro,convenience,Guanajuato
+C06,Distribuidora Lerma,wholesale,Guanajuato
+C07,Abarrotes Mayoristas del Bajio,wholesale,Guanajuato
+C08,Comercializadora Sierra Gorda,wholesale,Queretaro
+C09,Distribuidora Potosina,wholesale,San Luis Potosi
+C10,Grupo Abastos Aguascalientes,wholesale,Aguascalientes
+C11,Distribuidora Moreliana,wholesale,Michoacan
+C12,Mayoreo Celaya,wholesale,Guanajuato
+C13,Surtidora Irapuato,wholesale,Guanajuato
+C14,Ruta Queretaro Norte,route,Queretaro
+C15,Ruta Queretaro Sur,route,Queretaro
+C16,Ruta Leon,route,Guanajuato
+C17,Ruta Celaya,route,Guanajuato
+C18,Ruta San Juan del Rio,route,Queretaro
+C19,Ruta San Luis,route,San Luis Potosi
+C20,Ruta Aguascalientes,route,Aguascalientes

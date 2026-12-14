@@ -1,0 +1,14 @@
+week_start,product_line,forecast_median,planned_units,service_level
+2026-01-05,drinkable_yogurt,30101,29708,0.409
+2026-01-12,drinkable_yogurt,29643,29258,0.409
+2026-01-19,drinkable_yogurt,28372,28002,0.409
+2026-01-26,drinkable_yogurt,38363,37863,0.409
+2026-02-02,drinkable_yogurt,28630,28257,0.409
+2026-02-09,drinkable_yogurt,29130,28752,0.409
+2026-02-16,drinkable_yogurt,28852,28477,0.409
+2026-02-23,drinkable_yogurt,30476,30079,0.409
+2026-03-02,drinkable_yogurt,31278,31975,0.65
+2026-03-09,drinkable_yogurt,43067,44031,0.65
+2026-03-16,drinkable_yogurt,30563,31245,0.65
+2026-03-23,drinkable_yogurt,29749,30412,0.65
+2026-03-30,drinkable_yogurt,23767,24296,0.65
