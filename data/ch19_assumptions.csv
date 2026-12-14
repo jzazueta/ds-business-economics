@@ -1,0 +1,4 @@
+assumption,description,low,likely,high,unit
+lost_sale_cost,cost of a unit of demand not met,9,11,16,MXN per unit
+delist_prob,chance Cumbre delists after two breached quarters,0.01,0.08,0.25,probability
+volume_lost,share of Cumbre's volume not recovered elsewhere if delisted,0.30,0.50,0.80,share
